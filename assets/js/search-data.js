@@ -72,8 +72,8 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/blog/";
               },
-            },{id: "news-i-have-been-invited-to-evaluate-submissions-for-the-apart-research-aixbio-hackathon",
-          title: 'I have been invited to evaluate submissions for the Apart Research AIxBio hackathon....',
+            },{id: "news-i-have-been-invited-to-review-projects-for-the-apart-research-aixbio-hackathon",
+          title: 'I have been invited to review projects for the Apart Research AIxBio hackathon....',
           description: "",
           section: "News",},{id: "news-i-am-delighted-to-join-the-leadership-team-at-the-cambridge-boston-alignment-initiative-where-i-will-coordinate-aixbiosecurity-research-as-a-research-manager-this-summer",
           title: 'I am delighted to join the leadership team at the Cambridge Boston Alignment...',

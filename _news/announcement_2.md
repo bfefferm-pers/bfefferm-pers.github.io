@@ -6,4 +6,4 @@ related_posts: false
 published: true
 ---
 
-I have been invited to evaluate submissions for the [Apart Research](https://www.apartresearch.com/) AIxBio hackathon.
+I have been invited to review projects for the [Apart Research](https://www.apartresearch.com/) AIxBio hackathon.
